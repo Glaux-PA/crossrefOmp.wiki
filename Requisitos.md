@@ -10,4 +10,5 @@
 
 ### Asignar DOI en las publicaciones
 ![](https://github.com/Glaux-PA/crossrefOmp/assets/14233898/dacef4bf-ab19-46b4-a5d6-1f6a0e5e7afe)
+
 En la momografía correspondiente, ir a la pestaña publicación -> Identificadores, y ahí asignamos un DOI
